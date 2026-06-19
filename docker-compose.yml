@@ -1,0 +1,13 @@
+services:
+  mm-stream:
+    build: .
+    container_name: mm-stream
+    restart: unless-stopped
+    ports:
+      - "8888:8888"
+    environment:
+      - MM_URL=http://magicmirror:8080  # URL do seu MagicMirror
+      - RESOLUTION=1280x720
+      - FRAMERATE=5
+      - BITRATE=800k
+    shm_size: 256m
