@@ -1,4 +1,4 @@
-# mm-stream
+# MMM-stream
 
 Streams any web page (e.g. [MagicMirror²](https://magicmirror.builders/)) as an HLS video feed using headless Chromium, Xvfb, and ffmpeg — no physical display required.
 
